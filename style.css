@@ -144,3 +144,18 @@ a {
 .hero-button:hover {
     background-color: #1d4ed8;
 }
+
+.resume-button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.resume-button:hover {
+    background-color: #1d4ed8;
+}
