@@ -537,3 +537,14 @@ footer {
     }
 
 }
+
+/* Project Screenshots */
+.project-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 15px 0;
+}
