@@ -548,3 +548,15 @@ footer {
     border-radius: 8px;
     margin: 15px 0;
 }
+
+/* Stacked project screenshots */
+.project-images {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.project-images .project-image {
+    margin: 0;
+}

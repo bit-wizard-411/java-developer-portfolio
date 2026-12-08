@@ -64,8 +64,8 @@
         </div>
 
         <p class="hero-technologies">
-            JAVA &nbsp; | &nbsp; WEB DEVELOPMENT
-            &nbsp; | &nbsp; CORE PROGRAMMING
+            JAVA &nbsp; | &nbsp; SPRING BOOT
+            &nbsp; | &nbsp; WEB DEVELOPMENT
             &nbsp; | &nbsp; PROBLEM SOLVING
         </p>
 
@@ -92,7 +92,8 @@
 
             Through personal projects, I've gained hands-on
             experience developing Java applications, including
-            a Projectile Motion Calculator and a Diesel Engine
+            a Spring Boot Equipment Maintenance Tracker, a
+            Projectile Motion Calculator, and a Diesel Engine
             Performance Calculator.
 
             I hold a Bachelor's Degree in Mechanical Engineering
@@ -105,6 +106,49 @@
     <!-- Projects Section -->
     <section id="projects">
         <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>Equipment Maintenance Tracker</h3>
+
+            <div class="project-images">
+                <img src="images/MaintenanceTrackerDashboard.jpg"
+                    alt="Equipment Maintenance Tracker dashboard with due schedules and recent work orders"
+                    class="project-image">
+
+                <img src="images/MaintenanceTrackerWorkOrders.jpg"
+                    alt="Work orders view with status filters and role-aware actions"
+                    class="project-image">
+            </div>
+
+            <p>
+                A full-stack Spring Boot application for tracking
+                equipment, technicians, maintenance work orders, and
+                recurring preventive maintenance schedules. The REST
+                API is secured with JWT authentication and role-based
+                access for administrators and technicians, with
+                validated CRUD endpoints, pagination, and OpenAPI
+                documentation. A responsive HTML/CSS/JavaScript
+                interface is served directly by Spring, and the app
+                runs out of the box on an embedded H2 database with
+                an optional MySQL profile.
+            </p>
+
+            <div class="tech-stack">
+                <span>Java 21</span>
+                <span>Spring Boot</span>
+                <span>Spring Security + JWT</span>
+                <span>Spring Data JPA</span>
+                <span>REST API</span>
+                <span>H2 / MySQL</span>
+                <span>GitHub Actions</span>
+            </div>
+
+            <a href="https://github.com/bit-wizard-411/equipment-maintenance-tracker"
+            target="_blank"
+            rel="noopener noreferrer">
+                View on GitHub
+            </a>
+        </div>
 
         <div class="project">
             <h3>Projectile Motion Calculator</h3>
@@ -189,6 +233,20 @@
 
             </div>
 
+            <!-- Frameworks & Backend -->
+            <div class="skill-category">
+
+                <h3>Frameworks & Backend</h3>
+
+                <div class="skill-list">
+                    <span>Spring Boot</span>
+                    <span>Spring Security (JWT)</span>
+                    <span>Spring Data JPA</span>
+                    <span>REST APIs</span>
+                </div>
+
+            </div>
+
             <!-- Web Development -->
             <div class="skill-category">
 
@@ -210,6 +268,7 @@
                     <span>Visual Studio Code</span>
                     <span>Git</span>
                     <span>GitHub</span>
+                    <span>Maven</span>
                     <span>GitHub Copilot</span>
                 </div>
 
