@@ -118,6 +118,10 @@
                 <img src="images/MaintenanceTrackerWorkOrders.jpg"
                     alt="Work orders view with status filters and role-aware actions"
                     class="project-image">
+
+                <img src="images/MaintenanceTrackerCopilot.jpg"
+                    alt="Local AI Maintenance Copilot answering with citations and a draft work order"
+                    class="project-image">
             </div>
 
             <p>
@@ -133,11 +137,28 @@
                 an optional MySQL profile.
             </p>
 
+            <p>
+                It also includes a fully local AI Maintenance
+                Copilot: retrieval-augmented answers grounded in
+                maintenance manuals with citations, live tracker
+                context, and draft work orders that require human
+                confirmation. All inference runs on the host through
+                Ollama &mdash; no API keys or cloud calls.
+            </p>
+
+            <p class="project-disclaimer">
+                The copilot is advisory only and the bundled manuals are
+                synthetic demo content. It does not replace site safety
+                procedures, lockout/tagout, or manufacturer documentation.
+            </p>
+
             <div class="tech-stack">
                 <span>Java 21</span>
                 <span>Spring Boot</span>
                 <span>Spring Security + JWT</span>
                 <span>Spring Data JPA</span>
+                <span>Spring AI + Ollama</span>
+                <span>Local RAG</span>
                 <span>REST API</span>
                 <span>H2 / MySQL</span>
                 <span>GitHub Actions</span>

@@ -560,3 +560,11 @@ footer {
 .project-images .project-image {
     margin: 0;
 }
+
+.project-disclaimer {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    border-left: 3px solid var(--accent);
+    padding-left: 12px;
+    margin-top: 10px;
+}
