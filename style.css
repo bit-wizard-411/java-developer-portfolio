@@ -140,6 +140,10 @@ ul {
     transform: translateY(-2px);
 }
 
+.project a + a {
+    margin-left: 10px;
+}
+
 /* Hero button */
 .hero-button {
     display: inline-block;
