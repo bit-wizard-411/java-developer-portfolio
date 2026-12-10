@@ -10,6 +10,8 @@
     <title>Armand | Web Developer & Java Backend Developer Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
 <body>
 
@@ -27,49 +29,65 @@
         rel="noopener noreferrer">LinkedIn ↗</a>
     </nav>
 
+
     <!-- Hero Section -->
-    <div class="hero-content">
+    <section id="home">
 
-        <p class="hero-intro">HELLO, I'M ARMAND BOY CRISPO</p>
+        <div class="hero-content">
 
-        <h1>Aspiring Java Developer</h1>
+            <!-- Left: Hero Text -->
+            <div class="hero-text">
 
-        <h2>Building Practical Software Solutions.</h2>
+                <p class="hero-intro">HELLO, I'M ARMAND BOY CRISPO</p>
 
-        <p class="hero-description">
-            I'm a Mechanical Engineering graduate transitioning
-            into software development, with a focus on Java
-            programming, backend development, and building
-            practical software applications. I enjoy solving
-            technical problems and continuously improving
-            my programming skills.
-        </p>
+                <h1>Aspiring Java Developer</h1>
 
-        <div class="hero-actions">
+                <h2>Building Practical Software Solutions.</h2>
 
-            <a href="#projects" class="hero-button">
-                View My Projects
-            </a>
+                <p class="hero-description">
+                    I'm a Mechanical Engineering graduate transitioning
+                    into software development, with a focus on Java
+                    programming, backend development, and building
+                    practical software applications. I enjoy solving
+                    technical problems and continuously improving
+                    my programming skills.
+                </p>
 
-            <a href="#contact" class="contact-button">
-                Contact Me
-            </a>
+                <div class="hero-actions">
 
-            <a href="PUBLIC%20RESUME%20-%20ARMAND%20BOY%20CRISPO.pdf"
-            class="resume-button"
-            download>
-                Download Resume
-            </a>
+                    <a href="#projects" class="hero-button">
+                        View My Projects
+                    </a>
+
+                    <a href="#contact" class="contact-button">
+                        Contact Me
+                    </a>
+
+                    <a href="PUBLIC%20RESUME%20-%20ARMAND%20BOY%20CRISPO.pdf"
+                    class="resume-button" download>
+                        Download Resume
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Right: Hero Image -->
+            <div class="hero-image">
+                <img src="images/developer-workspace.jpg"
+                    alt="Software development workspace">
+            </div>
 
         </div>
 
+        <!-- Centered Technologies -->
         <p class="hero-technologies">
             JAVA &nbsp; | &nbsp; SPRING BOOT
             &nbsp; | &nbsp; WEB DEVELOPMENT
             &nbsp; | &nbsp; PROBLEM SOLVING
         </p>
 
-    </div>
+    </section>
 
 </header>
 
@@ -79,27 +97,35 @@
     <!-- About Section -->
     <section id="about">
         <h2>About Me</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="images/profile.jpg" alt="Professional profile photo">
+            </div>
 
-        <p>
-            I'm an aspiring Java Developer focused on
-            building practical software applications and
-            continuously improving my programming skills.
+            <div class="about-text">
+                <p>
+                    I'm an aspiring Java Developer focused on
+                    building practical software applications and
+                    continuously improving my programming skills.
 
-            My current focus is on Core Java, programming
-            fundamentals, and developing applications that
-            solve practical problems. I enjoy logical
-            problem-solving and understanding how software works.
+                    My current focus is on Core Java, programming
+                    fundamentals, and developing applications that
+                    solve practical problems. I enjoy logical
+                    problem-solving and understanding how software works.
 
-            Through personal projects, I've gained hands-on
-            experience developing Java applications, including
-            a Spring Boot Equipment Maintenance Tracker, a
-            Projectile Motion Calculator, and a Diesel Engine
-            Performance Calculator.
+                    Through personal projects, I've gained hands-on
+                    experience developing Java applications, including
+                    a Spring Boot Equipment Maintenance Tracker, a
+                    Projectile Motion Calculator, and a Diesel Engine
+                    Performance Calculator.
 
-            I hold a Bachelor's Degree in Mechanical Engineering
-            and am now focused on building a career in software
-            development.
-        </p>
+                    I hold a Bachelor's Degree in Mechanical Engineering
+                    and am now focused on building a career in software
+                    development.
+                </p>
+
+            </div>
+        </div>
     </section>
 
 
@@ -167,7 +193,8 @@
             <a href="https://github.com/bit-wizard-411/equipment-maintenance-tracker"
             target="_blank"
             rel="noopener noreferrer">
-                View on GitHub
+                <i class="devicon-github-original" aria-hidden="true"></i>
+                View on GitHub            
             </a>
         </div>
 
@@ -235,14 +262,10 @@
             <a href="https://bit-wizard-411.github.io/iron-and-pine/"
             target="_blank"
             rel="noopener noreferrer">
-                View Live Demo
+                <i class="devicon-github-original" aria-hidden="true"></i>
+                View Live Demo           
             </a>
 
-            <a href="https://github.com/bit-wizard-411/iron-and-pine"
-            target="_blank"
-            rel="noopener noreferrer">
-                View on GitHub
-            </a>
         </div>
 
         <div class="project">
@@ -268,7 +291,8 @@
             <a href="https://github.com/bit-wizard-411/ProjectileMotionCalculator"
             target="_blank"
             rel="noopener noreferrer">
-                View on GitHub
+                <i class="devicon-github-original" aria-hidden="true"></i>
+                View on GitHub            
             </a>
         </div>
 
@@ -296,12 +320,12 @@
             <a href="https://github.com/bit-wizard-411/DieselEnginePerformanceCalculator"
             target="_blank"
             rel="noopener noreferrer">
-                View on GitHub
+                <i class="devicon-github-original" aria-hidden="true"></i>
+                View on GitHub            
             </a>
         </div>
 
     </section>
-
 
     <!-- Skills Section -->
     <section id="skills">
@@ -318,68 +342,59 @@
 
             <!-- Programming Languages -->
             <div class="skill-category">
-
                 <h3>Programming Languages</h3>
 
                 <div class="skill-list">
-                    <span>Java 21</span>
-                    <span>Python (Basic)</span>
+                    <span><i class="devicon-java-plain colored"></i> Java 21</span>
+                    <span><i class="devicon-python-plain colored"></i> Python (Basic)</span>
                 </div>
-
             </div>
 
             <!-- Frameworks & Backend -->
             <div class="skill-category">
-
                 <h3>Frameworks & Backend</h3>
 
                 <div class="skill-list">
-                    <span>Spring Boot</span>
-                    <span>Spring Security (JWT)</span>
-                    <span>Spring Data JPA</span>
-                    <span>REST APIs</span>
+                    <span><i class="devicon-spring-original colored"></i> Spring Boot</span>
+                    <span><i class="devicon-spring-original colored"></i> Spring Security (JWT)</span>
+                    <span><i class="devicon-spring-original colored"></i> Spring Data JPA</span>
+                    <span><i class="devicon-spring-original colored"></i> REST APIs</span>
                 </div>
-
             </div>
 
-            <!-- Web Development -->
+            <!-- Web Technologies -->
             <div class="skill-category">
-
                 <h3>Web Technologies</h3>
 
                 <div class="skill-list">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>TypeScript</span>
-                    <span>React</span>
+                    <span><i class="devicon-html5-plain colored"></i> HTML</span>
+                    <span><i class="devicon-css3-plain colored"></i> CSS</span>
+                    <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                    <span><i class="devicon-typescript-plain colored"></i> TypeScript</span>
+                    <span><i class="devicon-react-original colored"></i> React</span>
                 </div>
-
             </div>
 
             <!-- Development Tools -->
             <div class="skill-category">
-
                 <h3>Development Tools</h3>
 
                 <div class="skill-list">
-                    <span>Visual Studio Code</span>
-                    <span>Git</span>
-                    <span>GitHub</span>
-                    <span>Maven</span>
-                    <span>npm</span>
+                    <span><i class="devicon-vscode-plain colored"></i> Visual Studio Code</span>
+                    <span><i class="devicon-git-plain colored"></i> Git</span>
+                    <span><i class="devicon-github-original"></i> GitHub</span>
+                    <span><i class="devicon-apache-plain colored"></i> Maven</span>
+                    <span><i class="devicon-npm-original-wordmark colored"></i> npm</span>
                     <span>Vitest</span>
                     <span>Playwright</span>
-                    <span>GitHub Actions</span>
-                    <span>GitHub Copilot</span>
+                    <span><i class="devicon-githubactions-plain colored"></i> GitHub Actions</span>
+                    <span><i class="devicon-githubcopilot-plain colored"></i> GitHub Copilot</span>
                 </div>
-
             </div>
 
         </div>
 
     </section>
-
 
     <!-- Contact Section -->
     <section id="contact">
@@ -397,6 +412,7 @@
 
             <a href="mailto:crispo.armandboy.0411@gmail.com"
             class="contact-link">
+                <i class="devicon-google-plain"></i>
                 Email Me
             </a>
 
@@ -404,6 +420,7 @@
             target="_blank"
             rel="noopener noreferrer"
             class="contact-link secondary-contact">
+                <i class="devicon-github-original"></i>
                 Visit My GitHub
             </a>
 
@@ -411,12 +428,14 @@
             target="_blank"
             rel="noopener noreferrer"
             class="contact-link secondary-contact">
+                <i class="devicon-linkedin-plain"></i>
                 Connect on LinkedIn
             </a>
 
         </div>
 
         <p class="contact-email">
+            <i class="devicon-google-plain"></i>
             crispo.armandboy.0411@gmail.com
         </p>
 
